@@ -5,9 +5,38 @@ enableXsrfProtection = false
 maxUploadSize = 25
 
 [theme]
-primaryColor = "#2563eb"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f8fafc"
-textColor = "#1e293b"
-font = "sans serif"
+base = "dark"
+primaryColor = "#38BDF8"
+backgroundColor = "#060913"
+secondaryBackgroundColor = "#0E1526"
+textColor = "#F1F5F9"
+linkColor = "#38BDF8"
+codeTextColor = "#7DD3FC"
+codeBackgroundColor = "#0B1120"
+borderColor = "#1E293B"
+baseRadius = "10px"
+buttonRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+font = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+chartCategoricalColors = ["#38BDF8", "#818CF8", "#34D399", "#FBBF24", "#F472B6", "#A78BFA", "#FB7185"]
+dataframeBorderColor = "#1E293B"
+dataframeHeaderBackgroundColor = "#0F172A"
+redColor = "#F87171"
+orangeColor = "#FB923C"
+yellowColor = "#FBBF24"
+greenColor = "#34D399"
+blueColor = "#38BDF8"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
 
+[theme.sidebar]
+backgroundColor = "#090E1A"
+secondaryBackgroundColor = "#111A2E"
+codeBackgroundColor = "#0B1120"
+textColor = "#E2E8F0"
+borderColor = "#1E293B"
+primaryColor = "#38BDF8"
